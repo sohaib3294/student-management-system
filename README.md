@@ -1,4 +1,9 @@
 # Student Management System
+
+![Cover](https://sohaib3294.github.io/images/student-management-system.svg)
+
+**Live Demo:** [https://sohaib3294.github.io/student-management-system/](https://sohaib3294.github.io/student-management-system/)
+
 Teacher-student management web app built with HTML, CSS and vanilla JavaScript.
 ## Features
 - Teacher sign-up and sign-in

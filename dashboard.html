@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - CRUD Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar: user name on the left, Logout button on the right -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <span id="navUserName" class="logo">User</span>
+    </div>
+    <div class="nav-right">
+      <button id="logoutBtn" class="nav-btn" type="button">Logout</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="form-box">
+      <h1 id="welcomeMessage">Welcome!</h1>
+      <p id="userEmailText" class="simple-text"></p>
+      <p class="simple-text">You are logged in. This is your dashboard.</p>
+    </div>
+
+    <h2>Student Management Form</h2>
+
+    <!-- Student Form -->
+    <form id="studentForm" class="form-box">
+      <label for="studentName">Name</label>
+      <input id="studentName" type="text" placeholder="Enter student name">
+
+      <label for="studentEmail">Email</label>
+      <input id="studentEmail" type="email" placeholder="Enter student email">
+
+      <label for="studentCourse">Course</label>
+      <input id="studentCourse" type="text" placeholder="Enter course">
+
+      <label for="studentRoll">Roll Number</label>
+      <input id="studentRoll" type="text" placeholder="Enter roll number">
+
+      <button id="studentSaveBtn" class="main-btn" type="submit">Save</button>
+    </form>
+
+    <h2>Students</h2>
+
+    <!-- Student Search -->
+    <div class="form-box">
+      <label for="studentSearchInput">Search by Name or Email</label>
+      <input id="studentSearchInput" type="text" placeholder="Type a name or email">
+
+      <button id="studentSearchBtn" class="main-btn" type="button">Search</button>
+      <button id="studentClearSearchBtn" class="main-btn" type="button">Show All</button>
+    </div>
+
+    <!-- Students Table -->
+    <table class="user-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Course</th>
+          <th>Roll Number</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="studentTableBody"></tbody>
+    </table>
+    <p id="noStudentsText" class="simple-text">No students added yet.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

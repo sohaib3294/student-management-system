@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - CRUD Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <span class="logo">CRUD Assignment</span>
+    </div>
+    <div class="nav-right">
+      <button id="signInBtn" class="nav-btn" type="button">Sign In</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>User Registration</h1>
+
+    <!-- Registration Form -->
+    <form id="userForm" class="form-box">
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Enter name">
+
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Enter email">
+
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Enter password">
+
+      <label for="confirmPassword">Confirm Password</label>
+      <input id="confirmPassword" type="password" placeholder="Confirm password">
+
+      <button id="submitBtn" class="main-btn" type="submit">Submit</button>
+    </form>
+
+    <h2>Registered Users</h2>
+
+    <!-- Users Table -->
+    <table class="user-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="userTableBody"></tbody>
+    </table>
+    <p id="noUsersText" class="simple-text">No users registered yet.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Student Management System
+Teacher-student management web app built with HTML, CSS and vanilla JavaScript.
+## Features
+- Teacher sign-up and sign-in
+- Add, update, delete and search students (name, email, course, roll number)
+- Per-teacher data isolation — each teacher only sees their own students
+- Data persists in localStorage; session handled with sessionStorage
+## Run
+Open `index.html` in a browser.
